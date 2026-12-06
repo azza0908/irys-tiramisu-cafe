@@ -1,0 +1,4 @@
+IRYS10,percent,10,0
+SWEET15,percent,15,100
+COFFEE5,fixed,5,50
+LOVE20,percent,20,150
